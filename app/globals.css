@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: var(--font-inter);
+  --font-body: var(--font-noto);
+  /* ===== Base / Surface ===== */
+  --color-bg: 250 250 250; /* 背景色 */
+  --color-surface: 255 255 255; /* 白背景 */
+  --color-border: 229 231 235; /* 薄いグレー */
+
+  /* ===== Text ===== */
+  --color-text-primary: 17 24 39; /* 見出し・本文の濃いグレー #111827 */
+  --color-text-secondary: 75 85 99; /* 薄めグレー #4B5563 */
+  --color-text-heading: 17 24 39; /* 見出し #111827 */
+  --color-text-body: 75 85 99; /* 本文 #4B5563 */
+  --color-text-strong: 30 41 59; /* 強調 #1E293B */
+  --color-text-muted: 107 114 128; /* 薄め #6B7280 */
+
+  /* ===== Accent (Custom Blue) ===== */
+  --color-accent: 20 78 148; /* 新しい青 */
+  --color-accent-hover: 15 60 115; /* ホバー用に少し濃いめに */
+  --color-accent-text: 255 255 255; /* #FFF 白文字 */
+
+  /* ===== Gold Accent ===== */
+  --color-gold: 212 175 55; /* 上品なゴールド */
+  --color-gold-light: 236 201 75; /* ハイライト */
+}
+
+/* ===== Global ===== */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: rgb(var(--color-bg));
+  color: rgb(var(--color-text-primary));
+  font-family: var(--font-body);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+strong {
+  color: rgb(var(--color-text-strong));
+}
+@keyframes logo-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-logo-marquee {
+  animation: logo-marquee 25s linear infinite;
+}
+
+.btn-accent {
+  background: rgb(var(--color-accent));
+  color: rgb(var(--color-accent-text)); /* 白 */
+}
+
+.btn-accent:hover {
+  background: rgb(var(--color-accent-hover));
+}
