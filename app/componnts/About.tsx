@@ -41,7 +41,7 @@ export default function About() {
 
           {/* 画像本体 */}
           <div className="overflow-hidden rounded-lg border border-[rgb(var(--color-border))] bg-[rgb(var(--color-surface))] shadow-lg h-50 sm:h-60">
-            <Image src="/man1.png" alt="プロフィール画像" fill className="object-cover" />
+            <Image src="/about/man1.png" alt="プロフィール画像" fill className="object-cover" />
           </div>
         </div>
 

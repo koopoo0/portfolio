@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from 'next/image';
 
 type Work = {
   title: string;
@@ -11,58 +11,53 @@ type Work = {
 
 const works: Work[] = [
   {
-    title: "企業コーポレートサイト",
-    type: "Webサイト制作",
+    title: '企業コーポレートサイト',
+    type: 'Webサイト制作',
     description:
-      "企業の信頼感を重視したコーポレートサイト。情報設計から実装まで一貫して対応しました。",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "microCMS"],
-    image: "/works/corporate.jpg",
-    href: "https://example.com",
+      '企業の信頼感を重視したコーポレートサイト。情報設計から実装まで一貫して対応しました。',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'microCMS'],
+    image: '/works/homepage1.png',
+    href: 'https://example.com',
   },
   {
-    title: "サービス紹介LP",
-    type: "Webサイト制作",
-    description:
-      "新規サービス立ち上げ用のLP。CTA導線と表示速度を重視した設計です。",
-    tech: ["React", "Vite", "SEO"],
-    image: "/works/lp.jpg",
-    href: "https://example.com",
+    title: 'サービス紹介LP',
+    type: 'Webサイト制作',
+    description: '新規サービス立ち上げ用のLP。CTA導線と表示速度を重視した設計です。',
+    tech: ['React', 'Vite', 'SEO'],
+    image: '/works/homepage2.png',
+    href: 'https://example.com',
   },
   {
-    title: "業務管理Webアプリ",
-    type: "Webアプリケーション開発",
-    description:
-      "社内業務を効率化する管理画面アプリ。認証・CRUDを実装しました。",
-    tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
-    image: "/works/dashboard.jpg",
-    href: "https://example.com",
+    title: '業務管理Webアプリ',
+    type: 'Webアプリケーション開発',
+    description: '社内業務を効率化する管理画面アプリ。認証・CRUDを実装しました。',
+    tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL'],
+    image: '/works/lp1.png',
+    href: 'https://example.com',
   },
   {
-    title: "予約管理システム",
-    type: "Webアプリケーション開発",
-    description:
-      "予約状況を一元管理できるWebアプリ。UIの分かりやすさを重視しています。",
-    tech: ["React", "Node.js"],
-    image: "/works/reservation.jpg",
-    href: "https://example.com",
+    title: '予約管理システム',
+    type: 'Webアプリケーション開発',
+    description: '予約状況を一元管理できるWebアプリ。UIの分かりやすさを重視しています。',
+    tech: ['React', 'Node.js'],
+    image: '/works/webapplication1.png',
+    href: 'https://example.com',
   },
   {
-    title: "モバイルアプリ（PWA）",
-    type: "スマホアプリケーション開発",
-    description:
-      "Web技術を活用したPWA。スマートフォンでの操作性を重視しました。",
-    tech: ["Next.js", "PWA", "TypeScript"],
-    image: "/works/pwa.jpg",
-    href: "https://example.com",
+    title: 'モバイルアプリ（PWA）',
+    type: 'スマホアプリケーション開発',
+    description: 'Web技術を活用したPWA。スマートフォンでの操作性を重視しました。',
+    tech: ['Next.js', 'PWA', 'TypeScript'],
+    image: '/works/homepage3.png',
+    href: 'https://example.com',
   },
   {
-    title: "UI / UX 改善プロジェクト",
-    type: "UI / UX デザイン",
-    description:
-      "既存WebサービスのUI改善。導線と視認性を中心に再設計しました。",
-    tech: ["Figma", "UI設計", "UX改善"],
-    image: "/works/uiux.jpg",
-    href: "https://example.com",
+    title: 'UI / UX 改善プロジェクト',
+    type: 'UI / UX デザイン',
+    description: '既存WebサービスのUI改善。導線と視認性を中心に再設計しました。',
+    tech: ['Figma', 'UI設計', 'UX改善'],
+    image: '/works/website2.png',
+    href: 'https://example.com',
   },
 ];
 
@@ -78,7 +73,7 @@ export default function Works() {
           実績
         </h2>
         <p className="text-base sm:text-lg text-[rgb(var(--color-text-body))]">
-          実際に公開されている制作・開発実績の一部です。
+          過去に携わった関連事例の一部です。
         </p>
       </div>
 
@@ -129,9 +124,7 @@ export default function Works() {
                 {work.title}
               </h3>
 
-              <p className="mb-4 text-sm text-[rgb(var(--color-text-muted))]">
-                {work.description}
-              </p>
+              <p className="mb-4 text-sm text-[rgb(var(--color-text-muted))]">{work.description}</p>
 
               <ul className="flex flex-wrap gap-2">
                 {work.tech.map((t) => (
